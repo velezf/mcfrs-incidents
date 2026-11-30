@@ -60,7 +60,10 @@ format it emits, and this repo owns the incident model.
   (`mcfrs-dispatch-transcribe` ADR 0003).
 - **Privacy.** Personal use. Server-side privacy transforms run before
   anything leaves `mcfrs-incidents`, and no medical detail is displayed.
-  Raw call audio and transcripts never enter a repo. Not legal advice:
+  Raw call audio and transcripts never enter a repo. The one outside
+  service that sees call content is the Anthropic API, which receives
+  dispatch transcript text (never audio) for matching
+  (`mcfrs-dispatch-transcribe` ADR 0005, Frank 2026-11-30). Not legal advice:
   receiving clear public-safety radio is generally lawful, and divulging it
   is restricted (`mcfrs-scanner` ADR 0002).
 
