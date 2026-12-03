@@ -117,3 +117,13 @@ UI and the choice persists per browser. Nothing is hard-coded to 14.
 
 Unit information is CAD assignment data. A unit shown on an incident is
 *assigned* to it; the app does not claim GPS position for any apparatus.
+
+## License
+
+Business Source License 1.1: see [`LICENSE`](LICENSE), which holds the
+Additional Use Grant, the Change Date and the Change License. Production use
+beyond that grant needs a commercial license from the Licensor.
+
+The starter icons in `public/` that came with create-next-app (`file.svg`,
+`globe.svg`, `next.svg`, `vercel.svg`, `window.svg`) are not part of the
+Licensed Work; they keep their own terms.
