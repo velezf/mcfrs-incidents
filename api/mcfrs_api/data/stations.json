@@ -12,7 +12,9 @@
       "M701",
       "A701",
       "A701B",
-      "DCN701"
+      "DCN701",
+      "AT701",
+      "ALS701?"
     ]
   },
   {
@@ -25,9 +27,9 @@
     "battalion": 1,
     "apparatus": [
       "PE702",
-      "E702B?",
+      "E702B",
       "A702",
-      "A702B?"
+      "A702B"
     ]
   },
   {
@@ -46,11 +48,11 @@
       "M703",
       "A703",
       "A703B",
-      "A703C?",
+      "A703C",
       "ALS703",
-      "SU703?",
-      "UT703B?",
-      "UT703C?"
+      "SU703",
+      "UT703B",
+      "UT703C"
     ]
   },
   {
@@ -66,7 +68,8 @@
       "A704",
       "W704",
       "M704?",
-      "ABT704?"
+      "ABT704?",
+      "AT704"
     ]
   },
   {
@@ -79,15 +82,14 @@
     "battalion": 4,
     "apparatus": [
       "PE705",
-      "PE705B?",
+      "PE705B",
       "A705",
       "A705B",
       "B705",
       "CT705",
-      "UT705?",
-      "CH705?",
-      "CH705B?",
-      "AT705?",
+      "UT705",
+      "CH705",
+      "CH705B",
       "ALS705?"
     ]
   },
@@ -102,8 +104,9 @@
     "apparatus": [
       "PE706",
       "T706",
-      "A706?",
-      "UT706?"
+      "A706",
+      "UT706",
+      "A706B?"
     ]
   },
   {
@@ -118,7 +121,8 @@
       "PE707",
       "A707",
       "HM707",
-      "UT707?"
+      "UT707",
+      "M707"
     ],
     "notes": "Special Operations station: Hazmat Response Team. A/M707 is staffed by Bethesda-Chevy Chase Rescue Squad."
   },
@@ -135,15 +139,15 @@
       "PAT708",
       "M708",
       "A708",
-      "A708B?",
+      "A708B",
       "A708C",
-      "ALS708?",
+      "ALS708",
       "CT708",
       "B708",
-      "UT708?",
+      "UT708",
       "UT708B?",
-      "UTV708?",
-      "BUTV708?"
+      "UTV708",
+      "BUTV708"
     ]
   },
   {
@@ -156,13 +160,13 @@
     "battalion": 5,
     "apparatus": [
       "PRE709",
-      "RE709B?",
+      "RE709B",
       "B709",
       "B709B",
       "W709",
-      "UT709?",
-      "UTV709?",
-      "A709?"
+      "UT709",
+      "UTV709",
+      "A709"
     ],
     "notes": "Frederick Rd (MD 355) at Hyattstown Mill Rd; mailing city is Clarksburg."
   },
@@ -179,7 +183,7 @@
       "E710B",
       "T710",
       "A710",
-      "ALS710?",
+      "ALS710",
       "SW710",
       "SW710B",
       "UT710?",
@@ -198,10 +202,10 @@
     "apparatus": [
       "PE711",
       "A711",
-      "A711B?",
+      "A711B",
       "ALS711",
-      "UT711?",
-      "UTV711?",
+      "UT711",
+      "UTV711",
       "E711B?"
     ]
   },
@@ -218,8 +222,8 @@
       "M712",
       "A712",
       "BC701",
-      "UT712?",
-      "UTV712?"
+      "UT712",
+      "UTV712"
     ],
     "notes": "Battalion 1 chief quarters here. Coordinate is the OSM/USGS GNIS point (source tag 'USGS Geonames', ~4-decimal precision); it sits between Cresthaven Dr and Chalmers Rd on New Hampshire Ave as the address describes, but treat as +/- ~100 m."
   },
@@ -238,7 +242,8 @@
       "M713",
       "A713",
       "B713",
-      "W713"
+      "W713",
+      "ALS713?"
     ]
   },
   {
@@ -279,7 +284,7 @@
     "battalion": 1,
     "apparatus": [
       "PE715",
-      "PE715B?",
+      "PE715B",
       "T715",
       "RS715",
       "M715",
@@ -301,7 +306,7 @@
       "PE716",
       "T716",
       "A716",
-      "MAU716?",
+      "MAU716",
       "AR716?"
     ]
   },
@@ -321,7 +326,8 @@
       "A717",
       "B717",
       "CT717",
-      "W717"
+      "W717",
+      "RE717"
     ]
   },
   {
@@ -336,8 +342,7 @@
       "PE718",
       "AT718",
       "A718",
-      "CP718?",
-      "EMS704?"
+      "CP718?"
     ]
   },
   {
@@ -350,9 +355,8 @@
     "battalion": 1,
     "apparatus": [
       "PE719",
-      "AT719",
       "A719?",
-      "EMS701?"
+      "EMS701"
     ]
   },
   {
@@ -398,7 +402,7 @@
       "B722",
       "W722",
       "MAB722",
-      "MCSU722?"
+      "MCSU722"
     ],
     "notes": "County-operated (no LFRD). MAB = Medical Ambulance Bus."
   },
@@ -428,8 +432,7 @@
     "battalion": 1,
     "apparatus": [
       "PE724",
-      "E724B?",
-      "AT724",
+      "E724B",
       "A724",
       "A724B?",
       "B724"
@@ -445,17 +448,18 @@
     "battalion": 4,
     "apparatus": [
       "PE725",
-      "PT725",
       "A725",
-      "A725B?",
-      "M725?",
+      "A725B",
+      "M725",
       "BC704",
-      "EMS704?",
+      "EMS704",
       "SU725?",
       "BT725",
-      "BS725?"
+      "BS725?",
+      "T725",
+      "ALS725?"
     ],
-    "notes": "Special Operations station: Hazmat and Technical Rescue Team. Battalion 4 chief quarters here. Wikipedia lists the aerial as PT725 (paramedic tower); RadioReference as T725."
+    "notes": "Special Operations station: Hazmat and Technical Rescue Team. Battalion 4 chief quarters here."
   },
   {
     "number": 26,
@@ -469,7 +473,8 @@
       "PE726",
       "A726",
       "MAB726",
-      "MCSU726?"
+      "MCSU726",
+      "A726B"
     ],
     "notes": "A/M726 is staffed by Bethesda-Chevy Chase Rescue Squad."
   },
@@ -482,8 +487,8 @@
     "longitude": -77.17688,
     "apparatus": [
       "E727",
-      "E727B?",
-      "T727?",
+      "E727B",
+      "T727",
       "CP727?"
     ],
     "notes": "Training academy, not a first-due station; no battalion. Address is the current PSTA (opened 2015), geocoded via Nominatim (OSM feature 'Montgomery County Public Safety Training Academy'). RadioReference still lists the former academy at 9710 Great Seneca Hwy, Rockville — do not use that."
@@ -520,7 +525,7 @@
       "A729B?",
       "BT729",
       "SU729?",
-      "BS729?"
+      "BS729"
     ],
     "notes": "Technical Rescue Team station."
   },
@@ -540,7 +545,7 @@
       "B730",
       "SW730",
       "SW730B",
-      "UT730?",
+      "UT730",
       "ABT730?"
     ],
     "notes": "Special Operations station: Swift Water Rescue Team."
@@ -579,12 +584,12 @@
     "apparatus": [
       "PE732",
       "A732",
-      "M732?",
+      "M732",
       "BC703",
       "EMS703",
       "SA700",
       "DC700",
-      "CP732?"
+      "CP732"
     ],
     "notes": "County-operated. Battalion 3 chief, EMS duty officer, safety officer and duty operations chief quarter here. Darnestown Rd at Shady Grove Rd."
   },
@@ -619,7 +624,7 @@
       "T734",
       "A734",
       "BC705",
-      "EMS705?",
+      "EMS705",
       "DCN734"
     ],
     "notes": "County-operated. Battalion 5 chief quarters here. Wikipedia lists the aerial as T734; RadioReference as AT734."
@@ -651,16 +656,14 @@
     "battalion": 4,
     "apparatus": [
       "PE740",
-      "AT740",
       "A740",
       "B740",
       "BT740",
       "CT740",
-      "UT740?",
-      "UTV740?",
-      "BUTV740?"
-    ],
-    "notes": "Wikipedia lists PE740/AT740; RadioReference lists E740, E740B, T740."
+      "UT740",
+      "UTV740",
+      "BUTV740"
+    ]
   },
   {
     "number": 41,

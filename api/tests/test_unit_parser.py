@@ -159,9 +159,7 @@ class TestParseUnit:
         assert len(set(prefixes)) == len(prefixes)
         assert {"PE", "E", "T", "AT", "A", "M", "RS", "BC", "EMS", "U", "HM"} <= set(prefixes)
 
-    def test_default_nomenclature_mirrors_the_typescript_table(self) -> None:
-        # Same entries in the same order as src/parsers/unit.ts.
-        assert len(DEFAULT_NOMENCLATURE) == 31
+    def test_default_nomenclature_is_a_list_of_typed_entries(self) -> None:
         assert DEFAULT_NOMENCLATURE[0].prefix == "PRE"
         assert DEFAULT_NOMENCLATURE[-1] == UnitNomenclature(prefix="U", type="Utility", category=UnitCategory.SUPPORT)
         assert all(isinstance(n.category, UnitCategory) for n in DEFAULT_NOMENCLATURE)

@@ -76,13 +76,19 @@ DEFAULT_NOMENCLATURE: list[UnitNomenclature] = [
     UnitNomenclature("E", "Engine", UnitCategory.ENGINE),
     UnitNomenclature("T", "Truck", UnitCategory.TRUCK),
     UnitNomenclature("AT", "Aerial Tower", UnitCategory.TRUCK),
+    # "P": a paramedic is riding. The same vehicle drops it when the medic leaves.
+    UnitNomenclature("PT", "Paramedic Truck", UnitCategory.TRUCK, role="ALS"),
+    UnitNomenclature("PAT", "Paramedic Aerial Tower", UnitCategory.TRUCK, role="ALS"),
     UnitNomenclature("TW", "Tower", UnitCategory.TRUCK),
     # Rescue
     UnitNomenclature("RS", "Rescue Squad", UnitCategory.RESCUE),
+    UnitNomenclature("PRS", "Paramedic Rescue Squad", UnitCategory.RESCUE, role="ALS"),
     UnitNomenclature("R", "Rescue", UnitCategory.RESCUE),
     # EMS transport
     UnitNomenclature("A", "Ambulance", UnitCategory.AMBULANCE, role="BLS"),
+    UnitNomenclature("PA", "Paramedic Ambulance", UnitCategory.AMBULANCE, role="ALS"),
     UnitNomenclature("M", "Medic", UnitCategory.MEDIC, role="ALS"),
+    UnitNomenclature("ALS", "ALS", UnitCategory.MEDIC, role="ALS"),
     # Chiefs and command
     UnitNomenclature("BC", "Battalion Chief", UnitCategory.CHIEF),
     UnitNomenclature("DC", "Duty Chief", UnitCategory.CHIEF),
