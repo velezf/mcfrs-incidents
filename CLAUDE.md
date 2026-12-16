@@ -41,6 +41,7 @@ cd api && uv sync --extra dev && uv run pytest -q && uv run ruff check .
 cd api && DATABASE_URL=... uv run alembic upgrade head
 cd api && uv run uvicorn mcfrs_api.app:app --reload --port 8000
 cd api && uv run bin/import-hydrants                # county GIS layer -> db + var/hydrants.json
+cd api && uv run bin/import-streets                 # county street names and ranges -> var/streets.json
 npm run dev                                        # frontend; /api/* proxies to API_URL (next.config.ts)
 npm test && npm run typecheck && npm run lint
 docker compose up -d db                            # local Postgres on the port in docker-compose.yml

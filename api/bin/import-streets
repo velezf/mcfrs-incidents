@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Import the county's street names and address ranges into var/streets.json (never committed).
+
+    cd api && uv run bin/import-streets                  # from the county's server
+    cd api && uv run bin/import-streets FILE.json ...    # from saved ArcGIS query replies
+
+Re-run to refresh. Source and use: mcfrs_api/services/streets.py.
+"""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import sys
+from pathlib import Path
+
+import httpx
+
+from mcfrs_api.services.streets import SNAPSHOT, fetch_county_layer, merge_features, save_snapshot
+
+
+async def main() -> None:
+    if len(sys.argv) > 1:
+        features = [f for p in sys.argv[1:] for f in json.loads(Path(p).read_text())["features"]]
+    else:
+        async with httpx.AsyncClient(headers={"User-Agent": "mcfrs-incidents/0.1 (street import)"}) as client:
+            features = await fetch_county_layer(client)
+    n = save_snapshot(merge_features(features))
+    print(f"{len(features)} segments, {n} streets -> {SNAPSHOT}")
+
+
+asyncio.run(main())

@@ -42,3 +42,7 @@ next-env.d.ts
 
 # local env (secrets)
 .env
+
+# The county street list: imported (api/bin/import-streets), never committed
+/api/var/streets.json
+/api/var/streets.tmp
